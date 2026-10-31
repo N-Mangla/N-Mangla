@@ -4,7 +4,7 @@
 
 I build enterprise SaaS interfaces where state, time, and data get complicated — from scheduling workflows to dashboards and asynchronous imports.
 
-**7+ years in software engineering** · Based in India · Open to relocating across Europe
+**7+ years in software engineering** · Based in India
 
 [Portfolio & case studies](https://nehamangla.com) · [LinkedIn](https://www.linkedin.com/in/nehamangla/) · [Email me (Gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=nehamangla500@gmail.com)
 
