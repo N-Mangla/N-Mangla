@@ -1,168 +1,59 @@
-<!--
-  GitHub Profile README
-  Repository: https://github.com/N-Mangla/N-Mangla
--->
-
 <div align="center">
 
-# Hey there, I'm Neha Mangla 👋
+# Neha Mangla
 
-### Senior Full Stack Engineer
+### Senior Full Stack Engineer · React / TypeScript specialist
 
-Building scalable enterprise applications and intuitive digital experiences  
-with **React, TypeScript, Node.js, and NestJS**
+Building dependable enterprise SaaS interfaces, data-heavy dashboards, and scheduling workflows.  
+**7+ years in software engineering** · Based in India · Open to relocating across Europe
 
-<br />
-
-<p align="center">
-  💼 <strong>7+ Years of Experience</strong>
-  &nbsp;&nbsp; • &nbsp;&nbsp;
-  🏢 <strong>Enterprise SaaS</strong>
-  &nbsp;&nbsp; • &nbsp;&nbsp;
-  🌍 <strong>Open to Relocation</strong>
-</p>
-
-<br />
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nehamangla/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Let's_Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=C75B9B"
-      alt="Connect with Neha Mangla on LinkedIn"
-    />
-  </a>
-  &nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nehamangla500@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Say_Hello-FF69B4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=C75B9B"
-      alt="Email Neha Mangla"
-    />
-  </a>
-</p>
+[**Portfolio & case studies**](https://nehamangla.com) · [**LinkedIn**](https://www.linkedin.com/in/nehamangla/) · [**Engineering notes**](https://nehamangla.com/blog) · [**Email**](mailto:nehamangla500@gmail.com)
 
 </div>
 
-<br />
+---
 
-<h2 align="center">🌸 About Me</h2>
+## Selected engineering work
 
-<table align="center">
-  <tr>
-    <td width="65%" valign="top">
-      <h3>Turning complex requirements into intuitive digital products.</h3>
-      <p>
-        I'm <strong>Neha Mangla</strong>, a Senior Full Stack Engineer from India
-        with 7+ years of experience creating scalable, accessible, and
-        user-focused web applications.
-      </p>
-      <ul>
-        <li>
-          💻 Specializing in
-          <strong>React, TypeScript, Node.js, and NestJS</strong>
-        </li>
-        <li>
-          🏗️ Building enterprise SaaS products, dashboards, design systems,
-          and scheduling workflows
-        </li>
-        <li>
-          🧩 Passionate about reusable architecture and polished user experiences
-        </li>
-        <li>
-          🧪 Advocate for maintainable code, accessibility, and reliable
-          automated testing
-        </li>
-        <li>
-          🌍 Open to international collaboration and relocation opportunities
-        </li>
-        <li>
-          ✨ Fun fact: I enjoy transforming complex requirements into simple,
-          intuitive interfaces
-        </li>
-      </ul>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img
-        width="260"
-        src="https://github.com/user-attachments/assets/c217d581-2626-45c8-8719-263df5aede37"
-        alt="Neha Mangla"
-      />
-    </td>
-  </tr>
-</table>
+### 🗓️ [Workforce Calendar UI Lab](https://github.com/N-Mangla/workforce-calendar-ui-lab)
 
-<br />
+**[Live demo](https://workforce-calendar-ui-lab.vercel.app)** · React · TypeScript · TanStack Query · Zustand · Vitest
 
-<h2 align="center">💡 Engineering Focus</h2>
+An independent scheduling UI built with **synthetic data**. Demonstrates day/week/month views, timezone-aware event labels, resource filtering, dense month layouts, data transformation, and loading/error/retry states.
 
-<table align="center">
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🎨 Frontend</h3>
-      <p>
-        Responsive and accessible interfaces built with React, TypeScript,
-        modern state management, and reusable component architecture.
-      </p>
-    </td>
-    <td width="34%" align="center" valign="top">
-      <h3>⚙️ Full Stack</h3>
-      <p>
-        Scalable APIs and enterprise workflows using Node.js, NestJS, Python,
-        REST APIs, and relational and document databases.
-      </p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>✅ Quality</h3>
-      <p>
-        Reliable applications supported by accessibility practices,
-        maintainable code, code reviews, and automated testing.
-      </p>
-    </td>
-  </tr>
-</table>
+**What to inspect:** [source and architecture notes](https://github.com/N-Mangla/workforce-calendar-ui-lab#architecture-notes) · [tests and run instructions](https://github.com/N-Mangla/workforce-calendar-ui-lab#testing-instructions)
 
-<br />
+### 🧩 [Engineering portfolio and case studies](https://github.com/N-Mangla/neha-mangla-engineering)
 
-<h2 align="center">🛠️ Tech Stack</h2>
+**[Visit nehamangla.com](https://nehamangla.com)** · React · TypeScript · Next.js
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,nestjs,python,html,css,tailwind,redux,vite,jest,postgres,mysql,mongodb,git,github&perline=9"
-      alt="Neha Mangla's technology stack"
-    />
-  </a>
-</p>
+Production-inspired engineering write-ups covering **workforce scheduling**, **asynchronous custom-metrics imports**, and **coaching effectiveness dashboards**. Examples and public materials are simplified and do not contain proprietary client code.
 
-<p align="center">
-  <strong>Frontend</strong><br />
-  React • TypeScript • JavaScript • HTML5 • CSS3 • Tailwind CSS
-</p>
+### 📝 [Engineering notes](https://nehamangla.com/blog)
 
-<p align="center">
-  <strong>Backend & Databases</strong><br />
-  Node.js • Express.js • NestJS • Python • PostgreSQL • MySQL • MongoDB
-</p>
+I write about frontend reliability and architectural trade-offs. Start with **[Why building a reliable calendar UI is harder than it looks](https://nehamangla.com/blog/reliable-scheduling-uis)** — event time semantics, timezone edge cases, async states, and real-world scheduling complexity.
 
-<p align="center">
-  <strong>State, Testing & Tooling</strong><br />
-  React Query • Redux • Zustand • Vitest • Jest • React Testing Library • Vite • Git
-</p>
+### 🤖 [Smart Meeting Memory Agent](https://github.com/N-Mangla/smart-meeting-memory-agent)
 
-<br />
-<br />
+A Python/Gemini experiment from an AI agents intensive program: meeting summaries, action-item extraction, and persistent meeting memory.
 
-<p align="center">
-  <em>
-    Great products begin with thoughtful conversations—feel free to reach out.
-  </em>
-</p>
+---
 
-<p align="center">
-  <strong>Thanks for visiting my profile! 🌷</strong>
-</p>
+## How I approach engineering
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:FF69B4,50:EF93C4,100:F8BBD0"
-  alt="Pink waving footer"
-/>
+- **Complex UI state:** calendar and scheduling views, filters, and API-driven workflows that remain understandable as requirements evolve.
+- **Reliability:** loading, empty, partial-failure, error, and retry paths treated as product behavior—not afterthoughts.
+- **Performance:** practical caching, request deduplication, and render optimization, informed by production SaaS work.
+- **Maintainability:** typed models, reusable components, testable transformations, and clear boundaries between data and presentation.
+- **End-to-end delivery:** strongest in React/TypeScript, with backend experience in Node.js, NestJS, REST APIs, and databases.
+
+**Core stack:** React · TypeScript · JavaScript · Node.js · NestJS · TanStack Query · Zustand · Redux · Vite · Vitest · Jest · React Testing Library · SQL / MongoDB
+
+---
+
+<div align="center">
+
+**Interested in engineering collaboration or frontend-heavy full-stack roles in Europe?**  
+[Portfolio](https://nehamangla.com) · [LinkedIn](https://www.linkedin.com/in/nehamangla/) · [Email me](mailto:nehamangla500@gmail.com)
+
+</div>
