@@ -2,7 +2,7 @@
 
 **Senior Full Stack Engineer · React / TypeScript specialist**
 
-I build enterprise SaaS interfaces where state, time, and data get complicated — from scheduling workflows to dashboards and asynchronous imports.
+I build enterprise SaaS interfaces where state, time, and data get complicated, from scheduling workflows to dashboards and asynchronous imports.
 
 **7+ years in software engineering** · Based in India
 
